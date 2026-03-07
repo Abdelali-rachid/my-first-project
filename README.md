@@ -1,6 +1,3 @@
-    ## Project Link
-
-[Click here to open the project](https://your-link-here.com)
 import os
 
 FILE_NAME = "tasks.txt"
